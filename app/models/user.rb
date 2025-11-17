@@ -5,8 +5,5 @@ class User < ApplicationRecord
          :recoverable, :rememberable, :validatable,
          :jwt_authenticatable, jwt_revocation_strategy:JwtDenylist
 
-  # for revocation strategy
-  def self.jwt_revocation_strategy
-    Devise::JWT::RevocationStrategies::JTIMatcher
-  end
+  
 end
